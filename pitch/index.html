@@ -847,6 +847,28 @@
   .workflow-stage .how-stage { --t2: clamp(16px, 1.35vw, 19px); --t3: 14px; }
   .demo.clear .how-stage .panel-head { font-size: clamp(19px, 1.6vw, 23px); }
   .workflow-stage .how-stage > .workflow-view > .panel { border: 0; box-shadow: none; background: transparent; }
+  /* Each step fills the card: views stretch to the tallest step, and content spreads to the bottom edge. */
+  .workflow-stage .how-stage.workflow-stack { align-items: stretch; }
+  .workflow-stage .how-stage > .workflow-view { display: flex; flex-direction: column; }
+  .workflow-stage .how-stage > .workflow-view > .panel { flex: 1; display: flex; flex-direction: column; }
+  .workflow-stage .how-stage .rubric { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; padding-bottom: 20px; }
+  .workflow-stage .how-stage .rubric > * { margin-top: 0; }
+  .workflow-stage .how-stage .bubble .user, .workflow-stage .how-stage .bubble .bot { font-size: 16px; padding: 7px 12px; }
+  .workflow-stage .how-stage .rubric .good { font-size: 16px; padding: 10px 14px; }
+  .workflow-stage .how-stage .rubric .law { font-size: 14px; }
+  .workflow-stage .how-stage .proof { justify-content: space-between; gap: 14px; }
+  .workflow-stage .how-stage .proof-rows { margin-top: 0; }
+  .workflow-stage .how-stage .proof-rows li { padding-block: clamp(11px, 2.2vh, 20px); }
+  .workflow-stage .how-stage .proof-name { font-size: 18px; }
+  .workflow-stage .how-stage .proof-tags, .workflow-stage .how-stage .proof-cosign { margin-top: 0; }
+  .workflow-stage .how-stage .bubble { padding: 6px 12px 12px; }
+  .workflow-stage .how-stage .bubble .user, .workflow-stage .how-stage .bubble .bot { font-size: clamp(16px, 1.35vw, 19px); padding: 9px 14px; }
+  .workflow-stage .how-stage .rubric h3 { font-size: clamp(20px, 1.8vw, 26px); }
+  .workflow-stage .how-stage .rubric .good { font-size: clamp(16px, 1.3vw, 18px); padding: 12px 16px; }
+  .workflow-stage .how-stage .rubric .law { font-size: 15px; }
+  .workflow-stage .how-stage .proof-score b { font-size: clamp(40px, 3.6vw, 52px); }
+  .workflow-stage .how-stage .proof-name { font-size: clamp(17px, 1.45vw, 20px); }
+  .workflow-stage .how-stage .proof-law { font-size: 14px; }
   .deck-slide.workflow-stop { padding: 0; border: 0; }
   @media (max-width: 960px) {
     .workflow-stage .how-row { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 20px; }
