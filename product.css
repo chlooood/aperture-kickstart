@@ -29,6 +29,10 @@ nav a, .header-cta { text-decoration: none; font-size: 13px; font-weight: 600; }
 nav a { position: relative; display: grid; place-items: center; min-height: 46px; color: var(--muted); }
 nav a:hover, nav a[aria-current] { color: var(--ink); }
 nav a[aria-current]::after { position: absolute; inset: auto 0 4px; height: 1px; background: var(--gold); content: ""; }
+nav a.nav-demo { min-height: 40px; padding: 0 16px; border-radius: 7px; background: #af853b; color: #19180f; font-size: 14px; box-shadow: 0 0 0 4px rgba(175, 133, 59, .18); display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; text-transform: none; }
+.nav-demo-short { display: none; }
+@media (max-width: 480px) { nav a.nav-demo { padding: 0 11px; font-size: 13px; } .nav-demo-long { display: none; } .nav-demo-short { display: inline; } }
+nav a.nav-demo:hover { background: #bd9652; color: #19180f; }
 .header-cta { justify-self: end; border: 1px solid var(--line); border-radius: 7px; padding: 9px 13px; }
 .header-cta:hover, .secondary:hover { background: #ebe5d7; }
 .header-cta span, .button span { margin-left: 6px; }
