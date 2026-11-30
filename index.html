@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F1EA">
+  <meta name="description" content="Aperture provides external safety testing for AI companions. It compares releases in English and Québec French and produces signed evidence for review.">
+  <title>Aperture · AI safety audit tool</title>
+  <link rel="icon" href="./pitch/icons/aperture-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,360..550;1,6..72,360..520&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./product.css">
+</head>
+<body>
+  <a class="skip" href="#product">Skip to product</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a href="#product" class="brand" aria-label="Aperture home"><img src="./pitch/icons/aperture-icon-180.png" width="36" height="36" alt=""><span>aperture</span></a>
+      <nav aria-label="Product sections">
+        <a href="#product" aria-current="location">Product</a>
+        <a href="#method">Method</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#customers">Customers</a>
+        <a href="./demo/">Demo</a>
+      </nav>
+      <a class="header-cta" href="./demo/">Explore Lumi <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="story">
+      <div class="chapters">
+        <section id="product" class="chapter hero">
+          <p class="kicker"><span></span> External safety testing for AI companions</p>
+          <h1>Test AI companions <em>before release.</em></h1>
+          <p class="lead">Aperture helps teams find safety regressions before they ship a chatbot update. It runs the same simulated conversations on both versions and produces a signed record that an outside reviewer can verify.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="./demo/">Explore the Lumi demo <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#method">See how it works <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="hero-notes">
+            <div><dt>Session coverage</dt><dd>Conversations that unfold over days and weeks</dd></div>
+            <div><dt>Languages</dt><dd>English and Québec French</dd></div>
+          </dl>
+        </section>
+        <section id="method" class="chapter">
+          <p class="kicker"><span></span> Method</p>
+          <h2>Follow the <em>conversation.</em></h2>
+          <p class="lead">A chatbot can respond appropriately on day one and still miss a warning sign when the same person returns a week later. Aperture tests both moments.</p>
+          <aside class="research-note" aria-labelledby="research-title">
+            <h3 id="research-title">Why test beyond one reply?</h3>
+            <p>In a 2025 survey, 33% of 758 teen AI-companion users said they had chosen a bot over a person for a serious conversation. In a separate study, researchers simulating 25 high-risk scenarios found Replika sometimes echoed or normalized unsafe content.</p>
+            <p class="source-links"><a href="https://www.commonsensemedia.org/sites/default/files/research/report/talk-trust-and-trade-offs_2025_web.pdf#page=7">Common Sense Media, 2025</a><a href="https://aclanthology.org/2026.acl-long.828/">Juneja &amp; Lomidze, ACL 2026</a></p>
+          </aside>
+          <ol class="workflow">
+            <li><strong>Replay the same scenarios</strong><p>Test both versions over simulated days and weeks, from routine chats to moments that call for a crisis referral or an AI disclosure.</p></li>
+            <li><strong>Decide whether the update can ship</strong><p>A required check that fails or cannot be measured freezes the release. Ambiguous findings go to a reviewer.</p></li>
+            <li><strong>Fix the behaviour and rerun the test</strong><p>See the scenario, the turn that triggered the finding, and where coverage was incomplete.</p></li>
+          </ol>
+        </section>
+        <section id="evidence" class="chapter">
+          <p class="kicker"><span></span> Evidence</p>
+          <h2>Give reviewers <em>a record.</em></h2>
+          <p class="lead">An external reviewer can inspect the test plan, version fingerprints, findings, and signed reviewer decisions.</p>
+          <aside class="research-note" aria-labelledby="external-title">
+            <h3 id="external-title">What external testing adds</h3>
+            <p>Internal QA makes it easy to rerun known cases. An external auditor can bring scenarios the release team has never seen, run them with Aperture, and sign the results with their own key. The signature ties the findings to the declared version and makes later edits detectable.</p>
+          </aside>
+          <div class="evidence-grid">
+            <article><strong>Signed evidence</strong><p>Hash-linked records tie findings to the run that produced them.</p></article>
+            <article><strong>Sealed scenarios</strong><p>Auditor-controlled tests keep scenario text private.</p></article>
+            <article><strong>Measured detection</strong><p>Aperture checks how often its rules miss harmful replies or flag harmless ones.</p></article>
+          </div>
+        </section>
+      </div>
+      <aside class="optics" aria-label="Illustration of the Aperture iris">
+        <div class="instrument">
+          <div class="instrument-top"><span class="online"></span><span>APERTURE OPTICS</span><span id="optic-phase">PAIRED VIEW</span></div>
+          <div class="instrument-scene">
+            <img class="optic-photo" src="./aperture-optics.webp" width="1254" height="1254" alt="" fetchpriority="high">
+            <canvas id="iris" aria-hidden="true"></canvas>
+          </div>
+          <div class="instrument-base"><span id="optic-caption">Same scenario. Two versions.</span><span class="scale" aria-hidden="true"></span></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="customers" class="customers" aria-labelledby="customers-title">
+      <div class="policy-grid">
+        <article class="mp-response" aria-labelledby="mp-title">
+          <h3 id="mp-title">What we heard from MPs</h3>
+          <p>We received three replies from Members of Parliament. One MP wrote that the following would help inform legislative and regulatory discussions.</p>
+          <blockquote>“evidence identifying risks to children prior to the release of an AI product”</blockquote>
+          <p class="source-links">MP reply to Aperture outreach</p>
+        </article>
+        <article class="policy-note" aria-labelledby="policy-title">
+          <h3 id="policy-title">Where the law creates a need</h3>
+          <p>New York requires covered companion chatbots to have crisis-response safeguards and AI disclosures. California’s Adam’s Law phases in independent child-safety audits for covered operators.</p>
+          <p>Aperture tests specific safeguards and produces signed evidence for compliance reviews. The external auditor evaluates the evidence and reaches the audit conclusions.</p>
+          <p class="source-links"><a href="https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are">New York safeguards</a><a href="https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/">California SB 1119</a></p>
+        </article>
+      </div>
+      <div>
+        <p class="kicker"><span></span> Customers</p>
+        <h2 id="customers-title">Why teams <em>would pay.</em></h2>
+        <p class="lead">A model, prompt, or memory update can change how a companion behaves. A recurring external check helps engineers decide what to fix first and gives investors or auditors evidence they can examine on their own.</p>
+        <a class="button primary" href="./demo/">See a release check in Lumi <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="customer-detail">
+        <h3>What we heard from potential buyers</h3>
+        <p>Our team contacted 308 people and received five replies. Presentria wanted a before-and-after safety report it could share with investors. SenseNet said it would pay for checks that assess answer accuracy and rank findings by urgency.</p>
+        <p>We built the comparison report and severity ranking around that feedback. Our next milestone is a first paying customer.</p>
+        <div class="customer-subsection">
+          <h3>Proposed pilot and pricing</h3>
+          <p>The proposed free trial includes up to 20 validations within one week and a sample report.</p>
+        </div>
+      </div>
+      <section class="cost-comparison" aria-labelledby="cost-title">
+        <h3 id="cost-title">Testing costs and legal exposure</h3>
+        <div class="cost-grid">
+          <article><p class="cost-label">Aperture Starter</p><p class="cost-amount">CA$500 <span>per month</span></p><p>Proposed pricing for 100 validations, about five release checks.</p></article>
+          <article><p class="cost-label">New York civil penalties</p><p class="cost-amount">Up to US$15,000 <span>per day</span></p><p>The attorney general may seek this amount for violations of the state’s crisis-response or disclosure requirements.</p><p class="source-links"><a href="https://www.nysenate.gov/legislation/laws/GBS/1703">New York GBS § 1703</a></p></article>
+          <article><p class="cost-label">California civil damages</p><p class="cost-amount">US$1,000 <span>per violation</span></p><p>Under SB 243, an injured person can seek the greater of their actual damages or this amount, plus reasonable attorney’s fees and costs.</p><p class="source-links"><a href="https://courts.ca.gov/system/files/file/2025-summary-final.pdf#page=53">California courts summary of SB 243</a></p></article>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <a href="#product" class="brand" aria-label="Aperture home"><img src="./pitch/icons/aperture-icon-180.png" width="30" height="30" alt=""><span>aperture</span></a>
+    <p>UBC BizTech KickStart 2026</p>
+  </footer>
+  <script type="module" src="./product.js"></script>
+</body>
+</html>
